@@ -1,9 +1,9 @@
 # Jump Probability Cup Forecasting Engine
 
 A structured football-prop forecasting framework built for binary prediction-market
-questions in the Jump / SportsPredict Probability Cup.
+questions in the Jump Trading/SportsPredict FIFA 2026 Probability Cup.
 
-The competition is over. This repository is its closing state, including a
+This repository is its closing state, comments and lesson learned, including a 
 post-competition review that overturned two versions' worth of the project's own
 design decisions — see **[Post-Competition Conclusions](docs/postmortems/post_competition_conclusions.md)**.
 
